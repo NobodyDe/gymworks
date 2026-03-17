@@ -24,12 +24,14 @@ The modern frontend for the GymWorks management system, built with Next.js, Reac
 ### Installation
 
 1. Clone the repository:
+
    ```bash
    git clone <repository-url>
    cd gymworks-frontend
    ```
 
 2. Install dependencies:
+
    ```bash
    pnpm install
    ```

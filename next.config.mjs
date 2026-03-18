@@ -6,6 +6,7 @@ const withNextIntl = createNextIntlPlugin('./src/i18n/request.js');
 const nextConfig = {
   /* config options here */
   reactCompiler: true,
+  staticPageGenerationTimeout: 180,
 };
 
 export default withNextIntl(nextConfig);

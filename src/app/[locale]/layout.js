@@ -1,12 +1,14 @@
-import { Sora } from 'next/font/google';
+import localFont from 'next/font/local';
 import { notFound } from 'next/navigation';
 import { NextIntlClientProvider, hasLocale } from 'next-intl';
 import { getTranslations } from 'next-intl/server';
 import { routing } from '@/i18n/routing';
 import '../globals.css';
 
-const soraSans = Sora({
-  subsets: ['latin'],
+const soraSans = localFont({
+  src: '../../fonts/Sora-Variable.ttf',
+  variable: '--font-sora',
+  weight: '100 800',
 });
 
 export function generateStaticParams() {

@@ -1,7 +1,11 @@
 import createMiddleware from 'next-intl/middleware';
 import { routing } from './i18n/routing';
 
-export default createMiddleware(routing);
+const handleI18nRouting = createMiddleware(routing);
+
+export default handleI18nRouting;
+
+export const proxy = handleI18nRouting;
 
 export const config = {
   matcher: ['/', '/(en|pt)/:path*'],

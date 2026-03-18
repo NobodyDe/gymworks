@@ -13,7 +13,9 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className={`${soraSans.className} antialiased overflow-x-hidden`}>{children}</body>
+      <body className={`${soraSans.className} antialiased overflow-x-hidden bg-primary`}>
+        {children}
+      </body>
     </html>
   );
 }

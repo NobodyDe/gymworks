@@ -1,4 +1,3 @@
-import Image from 'next/image';
 import { tv } from 'tailwind-variants';
 import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';

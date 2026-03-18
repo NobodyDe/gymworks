@@ -25,10 +25,7 @@ export default async function Navbar() {
         ))}
       </ul>
       <div className="flex gap-4">
-        <Link
-          href="/"
-          className={button({ size: 'bs', variant: 'hollow', responsive: 'md' })}
-        >
+        <Link href="/" className={button({ size: 'bs', variant: 'hollow', responsive: 'md' })}>
           {t('navbar.proceed')}
         </Link>
         <Link href="/" className={button({ size: 'bs', variant: 'fill' })}>

@@ -10,8 +10,7 @@ export const button = tv({
     },
     variant: {
       ghost: 'hover:opacity-70',
-      hollow:
-        'border-2 border-secondary hover:bg-secondary hover:text-primary active:scale-95',
+      hollow: 'border-2 border-secondary hover:bg-secondary hover:text-primary active:scale-95',
       fill: 'bg-secondary text-primary whitespace-nowrap hover:bg-transparent hover:text-secondary border-2 border-secondary active:scale-95',
     },
     responsive: {

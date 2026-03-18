@@ -6,12 +6,14 @@ import Pricing from '@/components/layout/pricing';
 
 export default function Home() {
   return (
-    <div className="min-h-screen min-w-screen flex items-center flex-col">
+    <div className="min-h-screen w-full bg-primary flex items-center flex-col overflow-hidden">
       <Navbar />
-      <Hero />
-      <Philosophy />
-      <Classes />
-      <Pricing />
+      <main className="max-4xl w-full">
+        <Hero />
+        <Philosophy />
+        <Classes />
+        <Pricing />
+      </main>
     </div>
   );
 }

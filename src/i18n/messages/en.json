@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "title": "GymWorks",
+    "description": "Unleash your true potential"
+  },
+  "navbar": {
+    "brand": "GYMWORKS",
+    "brand_short": "GW",
+    "proceed": "PROCEED",
+    "join_now": "JOIN NOW"
+  },
+  "nav": {
+    "programs": "Programs",
+    "equipment": "Equipment",
+    "locations": "Locations"
+  },
+  "hero": {
+    "decoration_alt": "Decoration",
+    "title": "UNLEASH THE VOID",
+    "subtitle": "UNCOMPROMISING STRENGTH",
+    "cta": "ENTER NOW"
+  }
+}

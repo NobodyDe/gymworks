@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "title": "GymWorks",
+    "description": "Liberte seu verdadeiro potencial"
+  },
+  "navbar": {
+    "brand": "GYMWORKS",
+    "brand_short": "GW",
+    "proceed": "ACESSAR",
+    "join_now": "INSCREVA-SE"
+  },
+  "nav": {
+    "programs": "Programas",
+    "equipment": "Equipamentos",
+    "locations": "Unidades"
+  },
+  "hero": {
+    "decoration_alt": "Decoração",
+    "title": "LIBERTE O VAZIO",
+    "subtitle": "FORÇA INCOMPARÁVEL",
+    "cta": "ENTRE AGORA"
+  }
+}

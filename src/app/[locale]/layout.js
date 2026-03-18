@@ -32,7 +32,7 @@ export default async function RootLayout({ children, params }) {
 
   return (
     <html lang={locale}>
-      <body className={`${soraSans.className} antialiased overflow-x-hidden`}>
+      <body className={`${soraSans.className} antialiased`}>
         <NextIntlClientProvider>{children}</NextIntlClientProvider>
       </body>
     </html>

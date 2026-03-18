@@ -3,9 +3,11 @@ import Navbar from '@/components/layout/navbar';
 
 export default function Home() {
   return (
-    <div className="h-screen w-screen bg-primary flex items-center flex-col">
+    <div className="min-h-screen w-full bg-primary flex items-center flex-col overflow-hidden">
       <Navbar />
-      <Hero />
+      <main className="max-4xl w-full">
+        <Hero />
+      </main>
     </div>
   );
 }

@@ -1,23 +1,26 @@
 import { tv } from 'tailwind-variants';
 
-export const linkButton = tv({
-  base: 'text-secondary',
+export const button = tv({
+  base: 'text-secondary inline-flex items-center justify-center cursor-pointer transition-all duration-300 ease-out',
   variants: {
     size: {
       sm: 'text-sm',
+      bs: 'text-base h-14 px-8',
       lg: 'text-2xl font-extrabold',
-      bs: 'text-base',
     },
-    outline: {
-      hollow: 'border-2 py-4 px-8',
-      fill: 'bg-secondary py-4 px-8 text-black whitespace-nowrap',
+    variant: {
+      ghost: 'hover:opacity-70',
+      hollow:
+        'border-2 border-secondary hover:bg-secondary hover:text-primary active:scale-95',
+      fill: 'bg-secondary text-primary whitespace-nowrap hover:bg-transparent hover:text-secondary border-2 border-secondary active:scale-95',
     },
-    responsiveVariants: {
-      md: 'hidden md:flex',
-      mobile: 'flex md:hidden',
+    responsive: {
+      md: 'hidden md:inline-flex',
+      mobile: 'inline-flex md:hidden',
     },
   },
   defaultVariants: {
     size: 'sm',
+    variant: 'ghost',
   },
 });

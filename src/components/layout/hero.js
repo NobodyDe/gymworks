@@ -2,7 +2,7 @@ import Image from 'next/image';
 import { tv } from 'tailwind-variants';
 import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
-import { linkButton } from '../styles/button';
+import { button } from '../styles/button';
 
 const typography = tv({
   base: 'text-secondary',
@@ -22,18 +22,15 @@ export default async function Hero() {
   const t = await getTranslations();
 
   return (
-    <section id="hero" className="flex flex-col justify-center items-center content-center">
-      <Image
-        src="/abstract-decoration.svg"
-        alt={t('hero.decoration_alt')}
-        width={500}
-        height={500}
-        className="absolute -top-11 right-[calc(50%-200px)] opacity-40"
-      />
+    <section
+      id="hero"
+      className="relative flex flex-col justify-center items-center content-center overflow-hidden"
+    >
+      <span className="absolute block top-0 right-[calc(50%-14rem)] rotate-45 opacity-40 w-md h-112 border border-secondary" />
       <div className="h-[calc(100vh-6.25rem)] pb-12 gap-10 flex flex-col md:justify-end items-center justify-center ">
         <h1 className={typography({ size: 'title' })}>{t('hero.title')}</h1>
         <h3 className={typography({ size: 'sub' })}>{t('hero.subtitle')}</h3>
-        <Link href="/" className={linkButton({ size: 'bs', outline: 'hollow' })}>
+        <Link href="/" className={button({ size: 'bs', variant: 'hollow' })}>
           {t('hero.cta')}
         </Link>
       </div>

@@ -12,3 +12,5 @@ export const LANDING_PAGE_SECTIONS = [
     label_key: 'locations',
   },
 ];
+
+export const CLASSES_SECTION_CARDS = 3;

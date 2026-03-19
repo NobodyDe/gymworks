@@ -15,9 +15,94 @@
     "locations": "Locations"
   },
   "hero": {
-    "decoration_alt": "Decoration",
     "title": "UNLEASH THE VOID",
     "subtitle": "UNCOMPROMISING STRENGTH",
     "cta": "ENTER NOW"
+  },
+  "philosophy": {
+    "title": "0% EXCUSES",
+    "subtitle": "TRANSFORM YOURSELF"
+  },
+  "classes": {
+    "desktopTitle": "CHOSE YOUR WEAPON",
+    "mobileTitle": "WEAPONS",
+    "cards": [
+      {
+        "title": "RECOVERY",
+        "subtitle": "REBUILD. REGENERATE. RETURN"
+      },
+      {
+        "title": "HIIT",
+        "subtitle": "INTENSE METABOLOC FIRE"
+      },
+      {
+        "title": "POWERLIFTING",
+        "subtitle": "STRENTH. FOCUS. PURE IRON."
+      }
+    ]
+  },
+  "pricing": {
+    "desktopTitle": "PRICING PLANS",
+    "mobileTitle": "PRICING",
+    "mobileButton": "SELECT",
+    "cards": [
+      {
+        "title": "STARTER",
+        "price": "$49",
+        "available": ["24/7 ACCESS", "BASIC GEAR", "COMMUNITY", "APP"]
+      },
+      {
+        "title": "PREMIUM",
+        "price": "$89",
+        "available": ["24/7 ACCESS", "PRO GEAR", "SAUNA", "1 PT SESSION"]
+      },
+      {
+        "title": "ELITE",
+        "price": "$149",
+        "available": ["ALL ACCESS", "UNLIMITED PT", "RECOVERY", "MEAL PLAN"]
+      }
+    ]
+  },
+  "team": {
+    "title": "THE ARCHITECTS",
+    "architects": [
+      {
+        "name": "ALEX V.",
+        "role": "HEAD OF STRENGTH"
+      },
+      {
+        "name": "SARAH T.",
+        "role": "ENDURANCE LEAD"
+      },
+      {
+        "name": "MARCUS T.",
+        "role": "STRENGTH COACH"
+      },
+      {
+        "name": "JONAS K.",
+        "role": "RECOVERY SPECIALIST"
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "WHAT THEY SAY",
+    "reviews": [
+      {
+        "quote": "THE ONLY GYM THAT MATTERS.",
+        "author": "K. VOID"
+      },
+      {
+        "quote": "STARK. BRUTAL. PERFECT.",
+        "author": "M. IRON"
+      },
+      {
+        "quote": "TRANSFORMED MY ENTIRE APPROACH TO FITNESS.",
+        "author": null
+      },
+      {
+        "quote": "NO FLUFF. JUST RESULTS. PURE VOID.",
+        "author": null
+      }
+    ]
   }
 }

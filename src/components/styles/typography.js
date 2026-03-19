@@ -1,15 +1,15 @@
 import { tv } from 'tailwind-variants';
 
 export const typography = tv({
-  base: 'text-secondary',
+  base: 'text-secondary text-center',
   variants: {
     size: {
-      sm: 'text-sm text-center',
-      title: 'md:text-9xl text-6xl font-extrabold text-center',
-      subTitle: 'md:text-5xl text-4xl font-extrabold text-center',
-      cardTitle: 'text-2xl text-center',
+      sm: 'text-sm ',
+      title: 'md:text-9xl text-6xl font-extrabold ',
+      subTitle: 'md:text-5xl text-4xl font-extrabold ',
+      cardTitle: 'text-2xl ',
       sub: 'text-base',
-      hero: 'md:text-9xl text-6xl font-extrabold max-w-[7ch] text-center',
+      hero: 'md:text-9xl text-6xl font-extrabold max-w-[7ch] ',
     },
     color: {
       primary: 'text-primary',
@@ -19,6 +19,9 @@ export const typography = tv({
     responsiveVariants: {
       md: 'hidden md:flex justify-center',
       mobile: 'flex md:hidden justify-center',
+    },
+    align: {
+      left: 'text-left',
     },
   },
   defaultVariants: {

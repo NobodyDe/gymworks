@@ -1,7 +1,7 @@
 import { tv } from 'tailwind-variants';
 
 export const button = tv({
-  base: 'text-secondary inline-flex items-center justify-center cursor-pointer transition-all duration-300 ease-out',
+  base: 'text-secondary inline-flex items-center justify-center cursor-pointer transition-all duration-300 ease-out w-fit',
   variants: {
     size: {
       sm: 'text-sm',

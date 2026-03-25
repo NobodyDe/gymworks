@@ -5,15 +5,12 @@
   },
   "navbar": {
     "brand": "GYMWORKS",
-    "brand_short": "GW",
+    "brandshort": "GW",
     "proceed": "PROCEED",
-    "join_now": "JOIN NOW"
+    "joinnow": "JOIN NOW",
+    "nav": [{ "option": "Programs" }, { "option": "Equipments" }, { "option": "Locations" }]
   },
-  "nav": {
-    "programs": "Programs",
-    "equipment": "Equipment",
-    "locations": "Locations"
-  },
+
   "hero": {
     "title": "UNLEASH THE VOID",
     "subtitle": "UNCOMPROMISING STRENGTH",
@@ -104,5 +101,43 @@
         "author": null
       }
     ]
+  },
+  "faq": {
+    "title": "FREQUENTLY ASKED",
+    "questions": [
+      {
+        "question": "CAN I CANCEL ANYTIME?",
+        "answer": "Yes. No contracts, no hidden fees. Cancel your membership anytime through your dashboard."
+      },
+      {
+        "question": "IS THERE A FREE TRIAL?",
+        "answer": "All new members get a 7-day trial with full access to classes and equipment."
+      },
+      {
+        "question": "WHAT SHOULD I BRING?",
+        "answer": "Just yourself. We provide towels, water, and lockers. Bring your own shoes."
+      },
+      {
+        "question": "HOW DO I BOOK A CLASS?",
+        "answer": "Book directly from the Schedule tab in your dashboard. Classes can be booked up to 7 days in advance."
+      },
+      {
+        "question": "DO YOU OFFER PERSONAL TRAINING?",
+        "answer": "Yes. All plans include access to our trainers. Elite members get unlimited 1-on-1 sessions."
+      }
+    ]
+  },
+  "location": {
+    "name": "GROUND ZERO",
+    "address": {
+      "street": "101 INDUSTRIAL BLVD",
+      "city": "CITY CORE, DX 84920"
+    }
+  },
+  "footer": {
+    "title": "NEVER MISS A SESSION",
+    "placeholder": "YOUR EMAIL...",
+    "subscribe": "SUBSCRIBE",
+    "copyright": "GYMWORKS © 2026"
   }
 }

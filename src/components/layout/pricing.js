@@ -57,9 +57,6 @@ export default async function Pricing() {
                 </p>
               ))}
             </div>
-            <Link href="/" className={button({ size: 'bs', variant: 'fill' })}>
-              {t('pricing.mobileButton')}
-            </Link>
           </li>
         ))}
       </ul>

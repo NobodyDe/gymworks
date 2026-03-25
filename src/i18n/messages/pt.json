@@ -5,19 +5,115 @@
   },
   "navbar": {
     "brand": "GYMWORKS",
-    "brand_short": "GW",
+    "brandshort": "GW",
     "proceed": "ACESSAR",
-    "join_now": "INSCREVA-SE"
-  },
-  "nav": {
-    "programs": "Programas",
-    "equipment": "Equipamentos",
-    "locations": "Unidades"
+    "joinnow": "INSCREVA-SE",
+    "nav": [{ "option": "Programas" }, { "option": "Equipamentos" }, { "option": "Unidades" }]
   },
   "hero": {
-    "decoration_alt": "Decoração",
+    "decorationalt": "Decoração",
     "title": "LIBERTE O VAZIO",
     "subtitle": "FORÇA INCOMPARÁVEL",
     "cta": "ENTRE AGORA"
+  },
+  "philosophy": {
+    "title": "0 DESCULPAS",
+    "subtitle": "TRANSFORME-SE"
+  },
+  "classes": {
+    "desktopTitle": "ESCOLHA SUA ARMA",
+    "mobileTitle": "ARMAS",
+    "cards": [
+      {
+        "title": "RECUPERAÇÃO",
+        "subtitle": "RECONSTRUA. REGENERE. RETORNE."
+      },
+      {
+        "title": "HIIT",
+        "subtitle": "FOGO METABÓLICO INTENSO"
+      },
+      {
+        "title": "LEVANTAMENTO DE PESO",
+        "subtitle": "FORÇA. FOCO. FERRO PURO."
+      }
+    ]
+  },
+  "pricing": {
+    "desktopTitle": "PLANOS E PREÇOS",
+    "mobileTitle": "PREÇOS",
+    "mobileButton": "SELECIONAR",
+    "cards": [
+      {
+        "title": "INICIANTE",
+        "price": "R$49",
+        "available": ["ACESSO 24/7", "EQUIPAMENTO BÁSICO", "COMUNIDADE", "APP"]
+      },
+      {
+        "title": "PREMIUM",
+        "price": "R$89",
+        "available": ["ACESSO 24/7", "EQUIPAMENTO PRO", "SAUNA", "1 SESSÃO DE PT"]
+      },
+      {
+        "title": "ELITE",
+        "price": "R$149",
+        "available": ["ACESSO TOTAL", "PT ILIMITADO", "RECUPERAÇÃO", "PLANO ALIMENTAR"]
+      }
+    ]
+  },
+  "team": {
+    "title": "OS ARQUITETOS",
+    "architects": [
+      { "name": "ALEX V.", "role": "CHEFE DE FORÇA" },
+      { "name": "SARAH T.", "role": "LÍDER DE RESISTÊNCIA" },
+      { "name": "MARCUS T.", "role": "TREINADOR DE FORÇA" },
+      { "name": "JONAS K.", "role": "ESPECIALISTA EM RECUPERAÇÃO" }
+    ]
+  },
+  "testimonials": {
+    "title": "O QUE DIZEM",
+    "reviews": [
+      { "quote": "A ÚNICA ACADEMIA QUE IMPORTA.", "author": "K. VOID" },
+      { "quote": "SECO. BRUTAL. PERFEITO.", "author": "M. IRON" },
+      { "quote": "TRANSFORMOU COMPLETAMENTE MINHA ABORDAGEM AO FITNESS.", "author": null },
+      { "quote": "SEM ENROLAÇÃO. SÓ RESULTADOS. PURO VAZIO.", "author": null }
+    ]
+  },
+  "faq": {
+    "title": "PERGUNTAS FREQUENTES",
+    "questions": [
+      {
+        "question": "POSSO CANCELAR A QUALQUER MOMENTO?",
+        "answer": "Sim. Sem contratos, sem taxas ocultas. Cancele sua assinatura a qualquer momento pelo seu painel."
+      },
+      {
+        "question": "HÁ UM PERÍODO DE TESTE GRATUITO?",
+        "answer": "Todos os novos membros têm 7 dias de teste com acesso completo às aulas e equipamentos."
+      },
+      {
+        "question": "O QUE DEVO TRAZER?",
+        "answer": "Só você mesmo. Fornecemos toalhas, água e armários. Traga seu próprio tênis."
+      },
+      {
+        "question": "COMO RESERVO UMA AULA?",
+        "answer": "Diretamente pela aba Agenda no seu painel. As aulas podem ser reservadas com até 7 dias de antecedência."
+      },
+      {
+        "question": "VOCÊS OFERECEM PERSONAL TRAINER?",
+        "answer": "Sim. Todos os planos incluem acesso aos nossos treinadores. Membros Elite têm sessões ilimitadas de 1 a 1."
+      }
+    ]
+  },
+  "location": {
+    "name": "GROUND ZERO",
+    "address": {
+      "street": "101 INDUSTRIAL BLVD",
+      "city": "CITY CORE, DX 84920"
+    }
+  },
+  "footer": {
+    "title": "NUNCA PERCA UMA SESSÃO",
+    "placeholder": "SEU E-MAIL...",
+    "subscribe": "INSCREVER-SE",
+    "copyright": "GYMWORKS © 2026"
   }
 }

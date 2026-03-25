@@ -5,3 +5,14 @@
   --color-secondary: #ffffff;
   --color-third: #ffffffb3;
 }
+
+.stripes {
+  height: 60px;
+  background: repeating-linear-gradient(-25deg, #000 0px, #000 10px, #fff 10px, #fff 20px);
+}
+.barra {
+  width: 3px; /* fininha */
+  height: 300px; /* alta */
+  background: #333; /* cinza escuro */
+  transform: rotate(-25deg); /* mesma inclinação das suas faixas */
+}

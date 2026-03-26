@@ -1,0 +1,26 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: gymworks-frontend
+  namespace: gymworks
+  labels:
+    app: gymworks-frontend
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: gymworks-frontend
+  template:
+    metadata:
+      labels:
+        app: gymworks-frontend
+    spec:
+      containers:
+        - name: gymworks-frontend
+          image: localhost:32000/gymworks-frontend:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 3000
+          env:
+            - name: NODE_ENV
+              value: production

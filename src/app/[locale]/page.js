@@ -11,9 +11,9 @@ import Footer from '@/components/layout/footer';
 
 export default function Home() {
   return (
-    <div className="min-h-screen w-full bg-primary flex items-center flex-col overflow-hidden">
+    <div className="min-h-dvh w-full bg-primary flex items-center flex-col overflow-hidden">
       <Navbar />
-      <main className="max-4xl w-full px-4">
+      <main className="max-w-4xl w-full px-4">
         <Hero />
         <Philosophy />
         <Classes />

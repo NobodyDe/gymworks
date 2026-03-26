@@ -8,7 +8,7 @@ export default async function Navbar() {
   const nav = t.raw('navbar.nav');
 
   return (
-    <nav className="max-w-4xl w-full flex  items-center px-6 gap-12 h-25 bg-primary z-50 mx-auto justify-between">
+    <nav className="sticky top-0 max-w-4xl w-full flex items-center px-6 gap-12 h-25 bg-primary/80 backdrop-blur-md z-50 mx-auto justify-between border-b border-secondary/10 animate-fade-in">
       <Link href="/" className={button({ size: 'lg', responsive: 'md' })}>
         {t('navbar.brand')}
       </Link>

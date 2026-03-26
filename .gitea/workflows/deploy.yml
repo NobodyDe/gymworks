@@ -22,24 +22,12 @@ jobs:
           apk add --no-cache git
           git clone --depth 1 --branch ${{ github.ref_name }}             "http://oauth2:${{ secrets.GITHUB_TOKEN }}@gitea-http.gitea.svc.cluster.local:3000/${{ github.repository }}.git" .
 
-      - name: Set up Docker Buildx
-        run: |
-          mkdir -p ~/.docker/cli-plugins
-          wget -O ~/.docker/cli-plugins/docker-buildx             "https://github.com/docker/buildx/releases/download/v0.19.3/buildx-v0.19.3.linux-amd64"
-          chmod +x ~/.docker/cli-plugins/docker-buildx
-
-          mkdir -p /etc/buildkit
-          cat > /etc/buildkit/buildkitd.toml <<TOML
-          [registry."10.152.183.211:5000"]
-            http = true
-          TOML
-
-          docker buildx create --name cibuilder --use             --config /etc/buildkit/buildkitd.toml             --driver-opt network=host
-
       - name: Build and Push Docker Image
         run: |
           TAG="${GITHUB_SHA::8}"
-          docker buildx build             --builder cibuilder             --network=host             --cache-from type=registry,ref=$REGISTRY/$IMAGE_NAME:buildcache             --cache-to type=registry,ref=$REGISTRY/$IMAGE_NAME:buildcache,mode=max             --tag $REGISTRY/$IMAGE_NAME:$TAG             --tag $REGISTRY/$IMAGE_NAME:latest             --push             --output type=image,registry.insecure=true             .
+          docker build             --tag $REGISTRY/$IMAGE_NAME:$TAG             --tag $REGISTRY/$IMAGE_NAME:latest             .
+          docker push $REGISTRY/$IMAGE_NAME:$TAG
+          docker push $REGISTRY/$IMAGE_NAME:latest
 
   deploy:
     runs-on: ubuntu-latest

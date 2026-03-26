@@ -7,17 +7,21 @@ import DiagonalBanner from './diagonal-banner';
 export default async function Footer() {
   const t = await getTranslations();
   return (
-    <footer className="max-h-[60vh] w-full flex flex-col justify-center bg-secondary">
+    <footer className="w-full flex flex-col justify-center bg-secondary">
       <DiagonalBanner color="dark" />
-      <div className="bg-secondary flex flex-col items-center gap-8 py-16 px-4">
+      <div className="bg-secondary flex flex-col items-center gap-8 px-4 py-16 md:px-8">
         <h3 className={typography({ size: 'subTitle', color: 'primary' })}>{t('footer.title')}</h3>
-        <form className="flex w-full px-50">
+        <form className="flex w-full max-w-3xl flex-col gap-3 sm:flex-row">
           <input
             type="email"
             placeholder={t('footer.placeholder')}
-            className="flex-1 bg-primary text-secondary px-6 py-4 text-sm border-2 border-primary outline-none placeholder:text-secondary"
+            aria-label={t('footer.placeholder')}
+            className="min-h-14 flex-1 border border-primary bg-primary px-6 text-sm text-secondary outline-none placeholder:text-secondary/60 focus-visible:border-primary"
           />
-          <button type="submit" className={clsx(button({ size: 'bs', variant: 'fill' }), 'invert')}>
+          <button
+            type="submit"
+            className={clsx(button({ size: 'bs', variant: 'fill' }), 'invert w-full sm:w-auto')}
+          >
             {t('footer.subscribe')}
           </button>
         </form>

@@ -1,36 +1,42 @@
 import { getTranslations } from 'next-intl/server';
 import { typography } from '../styles/typography';
+import { StaggerReveal } from '../ui/scroll-reveal';
 
 export default async function Testimonials() {
   const t = await getTranslations();
   const reviews = t.raw('testimonials.reviews');
   return (
-    <section className="md:h-[60vh] flex flex-col items-center gap-15 justify-center">
+    <section className="flex min-h-[32rem] flex-col items-center justify-center gap-10 border-x border-white/10 px-4 py-16 md:px-8 md:py-20">
       <h3 className={typography({ size: 'subTitle', color: 'secondary' })}>
         {t('testimonials.title')}
       </h3>
-      <ul className="flex md:flex-row flex-col justify-center items-center gap-10 max-w-7xl min-h-68 w-full">
-        {reviews.map((review, index) => (
+      <StaggerReveal
+        as="ul"
+        animation="fade-up"
+        staggerMs={140}
+        className="flex w-full max-w-7xl flex-col items-stretch justify-center gap-5 md:flex-row md:gap-6"
+      >
+        {reviews.map((review) => (
           <li
             key={review.quote}
-            className={
-              'bg-primary flex flex-col justify-center gap-5 border-2 border-white w-full h-full py-12 items-center invert md:invert-0'
-            }
+            className="card-hover section-frame flex min-h-52 w-full flex-col justify-between gap-6 border border-white/18 bg-primary px-6 py-8 md:min-h-64"
           >
             <h3 className={typography({ size: 'cardTitle', color: 'secondary' })}>
               {review.quote}
             </h3>
-            <h4
-              className={typography({
-                size: 'cardTitle',
-                color: 'third',
-              })}
-            >
-              {review.author}
-            </h4>
+            {review.author ? (
+              <h4
+                className={typography({
+                  size: 'sm',
+                  color: 'third',
+                })}
+              >
+                {review.author}
+              </h4>
+            ) : null}
           </li>
         ))}
-      </ul>
+      </StaggerReveal>
     </section>
   );
 }

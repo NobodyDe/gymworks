@@ -13,7 +13,7 @@ export const typography = tv({
     },
     color: {
       primary: 'text-primary',
-      seconday: 'text-secondary',
+      secondary: 'text-secondary',
       third: 'text-third',
     },
     responsiveVariants: {

@@ -8,9 +8,10 @@
     "brandshort": "GW",
     "proceed": "PROCEED",
     "joinnow": "JOIN NOW",
-    "nav": [{ "option": "Programs" }, { "option": "Equipments" }, { "option": "Locations" }]
+    "programs": "PROGRAMS",
+    "equipment": "EQUIPMENT",
+    "locations": "LOCATIONS"
   },
-
   "hero": {
     "title": "UNLEASH THE VOID",
     "subtitle": "UNCOMPROMISING STRENGTH",
@@ -21,7 +22,7 @@
     "subtitle": "TRANSFORM YOURSELF"
   },
   "classes": {
-    "desktopTitle": "CHOSE YOUR WEAPON",
+    "desktopTitle": "CHOOSE YOUR WEAPON",
     "mobileTitle": "WEAPONS",
     "cards": [
       {
@@ -30,11 +31,11 @@
       },
       {
         "title": "HIIT",
-        "subtitle": "INTENSE METABOLOC FIRE"
+        "subtitle": "INTENSE METABOLIC FIRE"
       },
       {
         "title": "POWERLIFTING",
-        "subtitle": "STRENTH. FOCUS. PURE IRON."
+        "subtitle": "STRENGTH. FOCUS. PURE IRON."
       }
     ]
   },
@@ -45,18 +46,33 @@
     "cards": [
       {
         "title": "STARTER",
-        "price": "$49",
-        "available": ["24/7 ACCESS", "BASIC GEAR", "COMMUNITY", "APP"]
+        "price": "$49/mo",
+        "available": [
+          "24/7 ACCESS",
+          "BASIC GEAR",
+          "COMMUNITY",
+          "APP"
+        ]
       },
       {
         "title": "PREMIUM",
-        "price": "$89",
-        "available": ["24/7 ACCESS", "PRO GEAR", "SAUNA", "1 PT SESSION"]
+        "price": "$89/mo",
+        "available": [
+          "24/7 ACCESS",
+          "PRO GEAR",
+          "SAUNA",
+          "1 PT SESSION"
+        ]
       },
       {
         "title": "ELITE",
-        "price": "$149",
-        "available": ["ALL ACCESS", "UNLIMITED PT", "RECOVERY", "MEAL PLAN"]
+        "price": "$149/mo",
+        "available": [
+          "ALL ACCESS",
+          "UNLIMITED PT",
+          "RECOVERY",
+          "MEAL PLAN"
+        ]
       }
     ]
   },

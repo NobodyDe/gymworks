@@ -46,7 +46,7 @@ jobs:
         run: |
           TAG="${GITHUB_SHA::8}"
           mkdir -p ~/.kube
-          echo "${{ secrets.KUBECONFIG }}" | base64 -d > ~/.kube/config
+          echo "${{ secrets.KUBE_CONFIG }}" | base64 -d > ~/.kube/config
           kubectl create namespace gymworks --dry-run=client -o yaml | kubectl apply -f -
           kubectl apply -f .k8s/deployment.yaml
           kubectl apply -f .k8s/service.yaml

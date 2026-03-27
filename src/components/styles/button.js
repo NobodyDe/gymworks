@@ -7,6 +7,7 @@ export const button = tv({
       sm: 'text-sm',
       bs: 'text-base h-14 px-8',
       lg: 'text-2xl font-extrabold',
+      xg: 'text-4xl font-extrabold',
     },
     variant: {
       ghost: 'hover:opacity-70',

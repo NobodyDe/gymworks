@@ -47,32 +47,17 @@
       {
         "title": "STARTER",
         "price": "$49/mo",
-        "available": [
-          "24/7 ACCESS",
-          "BASIC GEAR",
-          "COMMUNITY",
-          "APP"
-        ]
+        "available": ["24/7 ACCESS", "BASIC GEAR", "COMMUNITY", "APP"]
       },
       {
         "title": "PREMIUM",
         "price": "$89/mo",
-        "available": [
-          "24/7 ACCESS",
-          "PRO GEAR",
-          "SAUNA",
-          "1 PT SESSION"
-        ]
+        "available": ["24/7 ACCESS", "PRO GEAR", "SAUNA", "1 PT SESSION"]
       },
       {
         "title": "ELITE",
         "price": "$149/mo",
-        "available": [
-          "ALL ACCESS",
-          "UNLIMITED PT",
-          "RECOVERY",
-          "MEAL PLAN"
-        ]
+        "available": ["ALL ACCESS", "UNLIMITED PT", "RECOVERY", "MEAL PLAN"]
       }
     ]
   },

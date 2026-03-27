@@ -2,33 +2,51 @@ import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
 import { button } from '../styles/button';
 import { LANDING_PAGE_SECTIONS } from '@/constants/routes';
+import clsx from 'clsx';
 
 export default async function Navbar() {
   const t = await getTranslations();
-  const nav = t.raw('navbar.nav');
 
   return (
-    <nav className="max-w-4xl w-full flex  items-center px-6 gap-12 h-25 bg-primary z-50 mx-auto justify-between">
-      <Link href="/" className={button({ size: 'lg', responsive: 'md' })}>
+    <nav className="sticky top-0 z-50 mx-auto flex h-20 w-full max-w-[1120px] items-center justify-between gap-6 border-b border-white/10 bg-primary/82 px-4 backdrop-blur-xl sm:px-6 lg:px-8 animate-fade-in">
+      <Link
+        href="/"
+        className={clsx(button({ size: 'lg', responsive: 'md' }), 'tracking-[0.22em]')}
+      >
         {t('navbar.brand')}
       </Link>
-      <Link href="/" className={button({ size: 'lg', responsive: 'mobile' })}>
+      <Link
+        href="/"
+        className={clsx(button({ size: 'lg', responsive: 'mobile' }), 'tracking-[0.22em]')}
+      >
         {t('navbar.brandshort')}
       </Link>
-      <ul className="md:flex gap-6 hidden">
-        {nav.map((item) => (
-          <li key={item.option}>
-            <Link href={`#${item.option}`} className={button({ size: 'sm' })}>
-              {item.option}
+      <ul className="hidden items-center gap-6 md:flex">
+        {LANDING_PAGE_SECTIONS.map((item) => (
+          <li key={item.id}>
+            <Link
+              href={`#${item.id}`}
+              className={clsx(button({ size: 'sm' }), 'tracking-[0.18em]')}
+            >
+              {t(`navbar.${item.label_key}`)}
             </Link>
           </li>
         ))}
       </ul>
-      <div className="flex gap-4">
-        <Link href="/" className={button({ size: 'bs', variant: 'hollow', responsive: 'md' })}>
+      <div className="flex items-center gap-3 sm:gap-4">
+        <Link
+          href="#programs"
+          className={clsx(
+            button({ size: 'bs', variant: 'hollow', responsive: 'md' }),
+            'tracking-[0.14em]'
+          )}
+        >
           {t('navbar.proceed')}
         </Link>
-        <Link href="/" className={button({ size: 'bs', variant: 'fill' })}>
+        <Link
+          href="#locations"
+          className={clsx(button({ size: 'bs', variant: 'fill' }), 'tracking-[0.14em]')}
+        >
           {t('navbar.joinnow')}
         </Link>
       </div>

@@ -8,7 +8,9 @@
     "brandshort": "GW",
     "proceed": "ACESSAR",
     "joinnow": "INSCREVA-SE",
-    "nav": [{ "option": "Programas" }, { "option": "Equipamentos" }, { "option": "Unidades" }]
+    "programs": "PROGRAMAS",
+    "equipment": "EQUIPAMENTOS",
+    "locations": "UNIDADES"
   },
   "hero": {
     "decorationalt": "Decoração",

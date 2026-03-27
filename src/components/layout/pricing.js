@@ -1,7 +1,5 @@
 import { getTranslations } from 'next-intl/server';
 import { typography } from '../styles/typography';
-import Link from 'next/link';
-import { button } from '../styles/button';
 import clsx from 'clsx';
 import Image from 'next/image';
 import { PRICE_CARDS_IMAGES } from '@/constants/images';

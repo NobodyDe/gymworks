@@ -10,7 +10,7 @@ export default async function Testimonials() {
         {t('testimonials.title')}
       </h3>
       <ul className="flex md:flex-row flex-col justify-center items-center gap-10 max-w-7xl min-h-68 w-full">
-        {reviews.map((review, index) => (
+        {reviews.map((review) => (
           <li
             key={review.quote}
             className={

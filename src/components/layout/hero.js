@@ -3,7 +3,6 @@ import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
 import { button } from '../styles/button';
 import DiagonalBanner from './diagonal-banner';
-import DecorativeLines from '../styles/decorative-lines';
 
 const typography = tv({
   base: 'text-secondary',

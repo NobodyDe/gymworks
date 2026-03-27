@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
 import { button } from '../styles/button';
-import { LANDING_PAGE_SECTIONS } from '@/constants/routes';
 
 export default async function Navbar() {
   const t = await getTranslations();

@@ -9,7 +9,7 @@ export default async function Team() {
     <section className="w-full min-h-screen flex flex-col items-center gap-14 py-14">
       <h3 className={typography({ size: 'subTitle', color: 'secondary' })}>{t('team.title')}</h3>
       <ul className="max-w-7xl w-full flex flex-row flex-wrap gap-10 items-center justify-center">
-        {cards.map((card, index) => (
+        {cards.map((card) => (
           <li
             key={card.name}
             className="max-w-xl w-full h-88 border-2 border-white flex md:flex-row flex-col"

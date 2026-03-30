@@ -1,11 +1,9 @@
-import Workouts from '@/components/layout/dashboard/workouts';
+import TraininPage from '@/components/layout/dashboard/traininPage';
 
 export default async function Page() {
   return (
-    <div className="min-h-screen w-full bg-secondary text-primary">
-      <div>
-        <Workouts />
-      </div>
+    <div className="min-h-screen w-full bg-primary">
+      <TraininPage />
     </div>
   );
 }

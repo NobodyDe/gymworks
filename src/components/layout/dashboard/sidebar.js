@@ -6,7 +6,7 @@ export default async function SideBar() {
   const t = await getTranslations();
   const nav = t.raw('dashboard.nav');
   return (
-    <aside className="max-w-2xs w-full h-screen bg-primary">
+    <aside className="max-w-2xs w-full h-screen bg-primary border-r border-secondary/10">
       <div className="py-12 px-8 flex flex-col gap-8">
         <Link href="/dashboard" className={button({ size: 'xg' })}>
           {t('navbar.brandshort')}

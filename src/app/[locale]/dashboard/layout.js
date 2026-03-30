@@ -29,7 +29,7 @@ export default async function RootLayout({ children, params }) {
   return (
     <div className="flex">
       <SideBar />
-      <main className="w-full">{children}</main>
+      {children}
     </div>
   );
 }

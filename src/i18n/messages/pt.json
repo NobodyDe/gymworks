@@ -47,16 +47,19 @@
     "cards": [
       {
         "title": "INICIANTE",
+        "image": "starter",
         "price": "R$49",
         "available": ["ACESSO 24/7", "EQUIPAMENTO BÁSICO", "COMUNIDADE", "APP"]
       },
       {
         "title": "PREMIUM",
+        "image": "premium",
         "price": "R$89",
         "available": ["ACESSO 24/7", "EQUIPAMENTO PRO", "SAUNA", "1 SESSÃO DE PT"]
       },
       {
         "title": "ELITE",
+        "image": "elite",
         "price": "R$149",
         "available": ["ACESSO TOTAL", "PT ILIMITADO", "RECUPERAÇÃO", "PLANO ALIMENTAR"]
       }
@@ -117,5 +120,14 @@
     "placeholder": "SEU E-MAIL...",
     "subscribe": "INSCREVER-SE",
     "copyright": "GYMWORKS © 2026"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "nav": [
+      { "option": "OVERVIEW" },
+      { "option": "WORKOUTS" },
+      { "option": "SCHEDULE" },
+      { "option": "COMMUNITY" }
+    ]
   }
 }
